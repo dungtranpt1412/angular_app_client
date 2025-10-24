@@ -1,0 +1,15 @@
+<div class="main-container">
+  <nav class="side-menu">
+    <h2>Menu</h2>
+    <ul>
+      <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+      <li><a routerLink="/profile" routerLinkActive="active">Profile</a></li>
+      <li><button (click)="logout()">Đăng xuất</button></li>
+    </ul>
+  </nav>
+
+  <main class="content-area">
+    <!-- Nội dung của các trang con (Home, Profile) sẽ được hiển thị ở đây -->
+    <router-outlet></router-outlet>
+  </main>
+</div>
